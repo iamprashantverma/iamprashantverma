@@ -54,7 +54,7 @@ Passionate about understanding how intelligent systems are built, optimized, and
   <a href="mailto:prashant2k26@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" style="height:40px;" />
   </a>
-  <a href="https://leetcode.com/u/imprashantverma/" target="_blank">
+  <a href="https://leetcode.com/u/iamprashantverma/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-%23FFA116.svg?&style=for-the-badge&logo=leetcode&logoColor=white" style="height:40px;" />
   </a>
 </p>
